@@ -111,7 +111,7 @@ AI Agent 将自动调用 `create-doc-skill`，依次完成：
 ### 手动安装
 
 ```bash
-git clone https://github.com/peiqi10086/create-doc-skill.git .qoder/skills/create-doc-skill/
+git clone https://github.com/peiqi10086/create-doc-skill.git .skills/create-doc-skill/
 ```
 
 ---
