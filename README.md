@@ -112,10 +112,10 @@ AI Agent 将自动调用 `create-doc-skill`，依次完成：
 
 ```bash
 # 克隆到 Qoder skills 目录
-git clone <your-repo-url> ~/.qoder/skills/create-doc-skill/
+git clone https://github.com/peiqi10086/create-doc-skill.git ~/.qoder/skills/create-doc-skill/
 
 # 或放到项目目录
-git clone <your-repo-url> .qoder/skills/create-doc-skill/
+git clone https://github.com/peiqi10086/create-doc-skill.git .qoder/skills/create-doc-skill/
 ```
 
 ---
